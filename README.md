@@ -1,16 +1,64 @@
-# React + Vite
+<img width="948" height="1328" alt="image2" src="https://github.com/user-attachments/assets/f4868294-241a-478a-b9bc-1b9b7881e25c" />🔐 Password Generator App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Password Generator built with React, Vite, and Tailwind CSS. Generate secure passwords instantly with customizable length, numbers, and special characters, and copy them to your clipboard with a single click.
 
-Currently, two official plugins are available:
+🚀 Features
+Generate random secure passwords
+Adjustable password length (6–100 characters)
+Option to include:
+Numbers (0-9)
+Special Characters (!@#$%^&*()<>?:)
+One-click copy to clipboard
+Responsive and clean UI
+Built using React Hooks:
+useState
+useEffect
+useCallback
+useRef
+🛠️ Tech Stack
+React.js
+Vite
+Tailwind CSS
+JavaScript (ES6+)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+🧠 Concepts Used
+useState
+Used to manage:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Password length
+Number toggle
+Character toggle
+Generated password
+useEffect
 
-## Expanding the ESLint configuration
+Automatically generates a new password whenever settings change.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+useCallback
+
+Optimizes function recreation and improves performance.
+
+useRef
+
+References the password input field for clipboard copy functionality.
+
+🔒 Password Generation Logic
+Create a base character set containing alphabets.
+Append numbers if enabled.
+Append special characters if enabled.
+Generate random characters based on selected length.
+Display the generated password.
+Allow users to copy it directly to clipboard.
+
+🎯 Future Improvements
+Password strength indicator
+Show/Hide password option
+Exclude similar characters (O, 0, l, 1)
+Dark/Light mode toggle
+Password history
+Download password as text file
+
+
+👨‍💻 Author
+Sunil Kumar Gupta
+
