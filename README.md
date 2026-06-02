@@ -37,6 +37,13 @@ Character toggle
 Generated password
 useEffect
 
+# Frontend UI demo
+
+<img width="720" height="275" alt="Screenshot 2026-06-02 180625" src="https://github.com/user-attachments/assets/783b2639-42ee-4a25-812b-c0019e4dc518" />
+
+
+
+
 Automatically generates a new password whenever settings change.
 
 useCallback
