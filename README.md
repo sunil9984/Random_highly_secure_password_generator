@@ -1,4 +1,4 @@
-<img width="948" height="1328" alt="image2" src="https://github.com/user-attachments/assets/f4868294-241a-478a-b9bc-1b9b7881e25c" />🔐 Password Generator App
+ App - Password Generator App
 
 A modern and responsive Password Generator built with React, Vite, and Tailwind CSS. Generate secure passwords instantly with customizable length, numbers, and special characters, and copy them to your clipboard with a single click.
 
@@ -20,6 +20,11 @@ React.js
 Vite
 Tailwind CSS
 JavaScript (ES6+)
+
+
+# Folder Structure
+<img width="238" height="439" alt="Screenshot 2026-06-02 180405" src="https://github.com/user-attachments/assets/7cf012e0-2788-46ef-9790-80188e2e94b0" />
+
 
 
 🧠 Concepts Used
